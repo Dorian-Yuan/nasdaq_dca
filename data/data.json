@@ -1,58 +1,58 @@
 {
   "NDX": {
     "latest": {
-      "update_time": "2026-12-09 13:58:19",
+      "update_time": "2026-12-10 17:50:32",
       "decision": "🟢",
       "reasons": [
         "使用动态策略模型: Gemini权衡策略",
-        "估值因子得分: 3.84 (PE分位 87.7%)",
-        "情绪因子得分: 0.52 (VXN 30.50)",
-        "趋势因子得分: 2.87 (乖离率 -5.3%)",
-        "综合计算权重: 2.55倍"
+        "估值因子得分: 3.89 (PE分位 88.2%)",
+        "情绪因子得分: 0.46 (VXN 28.87)",
+        "趋势因子得分: 2.76 (乖离率 -4.7%)",
+        "综合计算权重: 2.52倍"
       ],
       "individual_decisions": {
-        "bias_decision": "2.87x",
-        "pe_decision": "3.84x",
-        "vol_decision": "0.52x",
-        "final_weight": 2.55
+        "bias_decision": "2.76x",
+        "pe_decision": "3.89x",
+        "vol_decision": "0.46x",
+        "final_weight": 2.52
       },
       "metrics": {
-        "price": 26691.38,
-        "ma200": 28178.95,
-        "bias_percent": -5.28,
-        "daily_return_percent": 0.9,
-        "pe": 24.9926,
-        "pe_percentile": 0.8768,
-        "volatility": 30.5,
+        "price": 26852.44,
+        "ma200": 28188.33,
+        "bias_percent": -4.74,
+        "daily_return_percent": 0.6,
+        "pe": 24.8901,
+        "pe_percentile": 0.8824,
+        "volatility": 28.87,
         "vol_name": "VXN"
       }
     }
   },
   "SP500": {
     "latest": {
-      "update_time": "2026-12-09 13:58:19",
+      "update_time": "2026-12-10 17:50:32",
       "decision": "🟢",
       "reasons": [
         "使用动态策略模型: 三因子策略",
-        "估值因子得分: 3.04 (PE分位 78.0%)",
-        "情绪因子得分: 0.37 (VIX 21.83)",
-        "趋势因子得分: 2.20 (乖离率 -1.5%)",
-        "综合计算权重: 1.99倍"
+        "估值数据缺失，给予默认得分 1.0",
+        "情绪因子得分: 0.36 (VIX 21.55)",
+        "趋势因子得分: 2.20 (乖离率 -1.6%)",
+        "综合计算权重: 1.17倍"
       ],
       "individual_decisions": {
         "bias_decision": "2.20x",
-        "pe_decision": "3.04x",
-        "vol_decision": "0.37x",
-        "final_weight": 1.99
+        "pe_decision": "1.00x",
+        "vol_decision": "0.36x",
+        "final_weight": 1.17
       },
       "metrics": {
-        "price": 7257.08,
-        "ma200": 7370.92,
-        "bias_percent": -1.54,
-        "daily_return_percent": 0.48,
-        "pe": 22.3548,
-        "pe_percentile": 0.7796,
-        "volatility": 21.83,
+        "price": 7258.07,
+        "ma200": 7372.76,
+        "bias_percent": -1.56,
+        "daily_return_percent": 0.01,
+        "pe": null,
+        "pe_percentile": null,
+        "volatility": 21.55,
         "vol_name": "VIX"
       }
     }
